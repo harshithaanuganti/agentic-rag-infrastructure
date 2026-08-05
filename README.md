@@ -4,8 +4,10 @@ Agentic RAG system on AWS using LangChain/LangGraph for retrieval and orchestrat
 
 ## Status
 
-- [ ] Ingestion pipeline: document loader → chunking → embedding (open corpus)
-- [ ] Vector store: pgvector setup
+- [x] Fetch pipeline: Hacker News API (stories + top-level comments)
+- [x] Chunking: recursive splitter, ~512 tokens, 10-20% overlap
+- [x] Embedding (local sentence-transformers model, all-MiniLM-L6-v2)
+- [x] Vector store: pgvector setup (local Docker Postgres)
 - [ ] Hybrid retrieval (BM25 + dense vector)
 - [ ] Generation: LLM call with retrieved context
 - [ ] End-to-end baseline pipeline test (local/Docker)

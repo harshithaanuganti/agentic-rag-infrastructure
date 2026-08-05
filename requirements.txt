@@ -1,0 +1,9 @@
+requests
+langchain
+langgraph
+langchain-postgres
+psycopg[binary]
+tiktoken
+ragas
+python-dotenv
+sentence-transformers
